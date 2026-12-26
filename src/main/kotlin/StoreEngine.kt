@@ -9,3 +9,10 @@ data class Product(
     val productStockCount: Int,
     val productSupplier: Supplier?
 )
+
+data class CustomerOrder(
+    val oderID: String,
+    val itemsOrdered: List<Product>,
+    val deliveryCity: String?,
+    val promoCode: String?
+)
