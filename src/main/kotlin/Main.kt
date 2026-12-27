@@ -14,6 +14,22 @@ fun main() {
             productPrice = 59.5,
             productStockCount = 12,
             productSupplier = genericSupplier
+        ),
+        Product(
+            productID = "PO2",
+            productName = "Sandwich-maker",
+            productCategory = "Appliances",
+            productPrice = 59.5,
+            productStockCount = 12,
+            productSupplier = genericSupplier
+        ),
+        Product(
+            productID = "PO3",
+            productName = "Samsung A07",
+            productCategory = "Phones",
+            productPrice = 59.5,
+            productStockCount = 12,
+            productSupplier = samsung
         )
     )
 
