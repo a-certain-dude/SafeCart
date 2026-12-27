@@ -35,7 +35,7 @@ fun main() {
         )
     )
 
-    val cartonX2= listOf(
+    val cartonX2 = listOf(
         Product(
             productID = "NF-56L",
             productName = "Ntempa-56l",
@@ -43,6 +43,14 @@ fun main() {
             productPrice = 5_400.00,
             productStockCount = 34,
             productSupplier = genericSupplier
+        ),
+        Product(
+            productID = "Itel-64+4",
+            productName = "Itel a70",
+            productCategory = "Phones",
+            productPrice = 2_100.00,
+            productStockCount = 18,
+            productSupplier = itel
         )
     )
 
