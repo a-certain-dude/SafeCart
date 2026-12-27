@@ -6,7 +6,7 @@ fun main() {
     val samsung = Supplier(name = "Samsung", supportEmail = "support@samsungGhana.com")
     val genericSupplier = Supplier(name = "Local WholeSale Supplier", supportEmail = null)
 
-    val abenaStockCarton= listOf(
+    val abenaStockCarton = listOf(
         Product(
             productID = "PO1",
             productName = "Rice-cooker",
@@ -30,6 +30,17 @@ fun main() {
             productPrice = 59.5,
             productStockCount = 12,
             productSupplier = samsung
+        )
+    )
+
+    val oboloVenturesCarton = listOf(
+        Product(
+            productID = "NF-56L",
+            productName = "Ntempa-56l",
+            productCategory = "Refrigerators",
+            productPrice = 5_400.00,
+            productStockCount = 34,
+            productSupplier = genericSupplier
         )
     )
 
