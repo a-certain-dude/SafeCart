@@ -61,7 +61,7 @@ fun main() {
 
     "-----Suppliers Names-----".print()
     allInventory.forEach {
-        "${it.productName} - ${it.productSupplier?.supportEmail ?: it.productSupplier}".print()
+        "Name : ${it.productName} - Email, Supplier if email is null: ${it.productSupplier?.supportEmail ?: it.productSupplier}".print()
     }
 
 }
