@@ -51,7 +51,15 @@ fun main() {
             productPrice = 2_100.00,
             productStockCount = 18,
             productSupplier = itel
-        )
+        ),
+        Product(
+            "P04",
+            "Laptop Core i5",
+            "Computing",
+            5500.0,
+            3,
+            null
+        ),
     )
 
     /*Unpack the shipment, combine two list and make them one using flatten */
