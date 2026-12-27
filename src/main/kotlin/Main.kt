@@ -5,6 +5,7 @@ package org.example
 fun main() {
     val samsung = Supplier(name = "Samsung", supportEmail = "support@samsungGhana.com")
     val genericSupplier = Supplier(name = "Local WholeSale Supplier", supportEmail = null)
+    val itel = Supplier(name = "Itel", supportEmail = "info@itel.org")
 
     val abenaStockCarton = listOf(
         Product(
