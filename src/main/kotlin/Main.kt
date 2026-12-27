@@ -54,5 +54,8 @@ fun main() {
         )
     )
 
+    val allInventory: List<Product> = listOf(cartonX1, cartonX2).flatten()
+    allInventory.print()
+    allInventory.forEach { it.print() } // this one strips them one by one.
 
 }
