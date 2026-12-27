@@ -6,5 +6,16 @@ fun main() {
     val samsung = Supplier(name = "Samsung", supportEmail = "support@samsungGhana.com")
     val genericSupplier = Supplier(name = "Local WholeSale Supplier", supportEmail = null)
 
+    val cartonEX1 = listOf(
+        Product(
+            productID = "PO1",
+            productName = "Rice-cooker",
+            productCategory = "Appliances",
+            productPrice = 59.5,
+            productStockCount = 12,
+            productSupplier = genericSupplier
+        )
+    )
+
 
 }
