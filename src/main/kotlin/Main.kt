@@ -19,7 +19,7 @@ fun main() {
             productID = "PO2",
             productName = "Sandwich-maker",
             productCategory = "Appliances",
-            productPrice = 59.5,
+            productPrice = 15.5,
             productStockCount = 12,
             productSupplier = genericSupplier
         ),
