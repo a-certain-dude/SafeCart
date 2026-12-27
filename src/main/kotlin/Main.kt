@@ -7,7 +7,8 @@ fun main() {
     val genericSupplier = Supplier(name = "Local WholeSale Supplier", supportEmail = null)
     val itel = Supplier(name = "Itel", supportEmail = "info@itel.org")
 
-    val abenaStockCarton = listOf(
+    /*Carton or boxes containing product we received*/
+    val cartonX1 = listOf(
         Product(
             productID = "PO1",
             productName = "Rice-cooker",
@@ -34,7 +35,7 @@ fun main() {
         )
     )
 
-    val oboloVenturesCarton = listOf(
+    val cartonX2= listOf(
         Product(
             productID = "NF-56L",
             productName = "Ntempa-56l",
