@@ -76,4 +76,12 @@ fun main() {
         "Name : ${it.productName} -  ${it.productSupplier?.supportEmail ?: "No e-mail"}".print()
     }
 
+    val (outOfStock, availableStock) = allInventory.partition {
+        it.productStockCount <= 0
+    }
+
+   
+    outOfStock.print()
+    availableStock.print()
+
 }
