@@ -73,7 +73,7 @@ fun main() {
     }*/
 
     allInventory.forEach {
-        "Name : ${it.productName} - Email, Supplier if email is null: ${it.productSupplier?.supportEmail ?: it.productSupplier}".print()
+        "Name : ${it.productName} -  ${it.productSupplier?.supportEmail ?: "No e-mail"}".print()
     }
 
 }
