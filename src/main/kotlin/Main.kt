@@ -81,7 +81,13 @@ fun main() {
     }
 
 
-    outOfStock.map { it.productName }.print()
+    "-----Out Of date Stocks-----".print()
+    "Name: ${outOfStock.map { it.productName }} Stock Balance: ${outOfStock.map { it.productStockCount }}".print()
+
+    "-----Available Stocks-----".print()
+    "Name: ${availableStock.map { it.productName }},Stock: ${availableStock.map { it.productStockCount }} ".print()
+
+    /*outOfStock.map { it.productName }.print()
     outOfStock.map { it.productStockCount }.print()
 
    
