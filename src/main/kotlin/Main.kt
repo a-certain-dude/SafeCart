@@ -80,6 +80,10 @@ fun main() {
         it.productStockCount <= 0
     }
 
+
+    outOfStock.map { it.productName }.print()
+    outOfStock.map { it.productStockCount }.print()
+
    
     outOfStock.print()
     availableStock.print()
