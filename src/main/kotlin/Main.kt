@@ -68,6 +68,10 @@ fun main() {
     allInventory.forEach { it.print() } // this one strips them one by one.
 
     "-----Suppliers Names-----".print()
+   /* allInventory.forEach {
+        "Name : ${it.productName} -  ${it.productSupplier?.supportEmail ?: it.productSupplier}".print()
+    }*/
+
     allInventory.forEach {
         "Name : ${it.productName} - Email, Supplier if email is null: ${it.productSupplier?.supportEmail ?: it.productSupplier}".print()
     }
