@@ -94,6 +94,8 @@ fun main() {
     "Front Window Display".print()
     availableStock.take(2).joinToString().print()
 
+    "Main Shelf".print()
+    availableStock.drop(2).joinToString().print()
 
 
     /*outOfStock.map { it.productName }.print()
