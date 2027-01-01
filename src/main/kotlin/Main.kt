@@ -91,6 +91,11 @@ fun main() {
     "-----Available Stocks-----".print()
     "Name: ${availableStock.map { it.productName }},Stock: ${availableStock.map { it.productStockCount }} ".print()
 
+    "Front Window Display".print()
+    availableStock.take(2).joinToString().print()
+
+
+
     /*outOfStock.map { it.productName }.print()
     outOfStock.map { it.productStockCount }.print()
 
