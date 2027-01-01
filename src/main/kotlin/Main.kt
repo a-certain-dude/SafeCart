@@ -97,6 +97,9 @@ fun main() {
     "Main Shelf".print()
     availableStock.drop(2).joinToString().print()
 
+    "Flash Sales Products".print()
+    allInventory.slice(listOf(0, 2)).print()
+    allInventory.forEach { it. }
 
     /*outOfStock.map { it.productName }.print()
     outOfStock.map { it.productStockCount }.print()
