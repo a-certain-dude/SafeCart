@@ -102,6 +102,10 @@ fun main() {
     "-----Flash Sales Products-----".print()
     allInventory.slice(0..2).forEach { it.print() }
 
+    val productCatalogue: Map<String, Product> = allInventory.associate { it.productID to it }
+    productCatalogue.forEach {
+        "ID: ${it.key}  Product:    ````````````````````````````${it.value}".print()
+    }
 
     /*outOfStock.map { it.productName }.print()
     outOfStock.map { it.productStockCount }.print()
