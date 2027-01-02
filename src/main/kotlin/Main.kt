@@ -18,7 +18,7 @@ fun main() {
             productName = "Rice-cooker",
             productCategory = "Appliances",
             productPrice = 59.5,
-            productStockCount = 12,
+            productStockCount = 1,
             productSupplier = genericSupplier
         ),
         Product(
@@ -34,7 +34,7 @@ fun main() {
             productName = "Samsung A07",
             productCategory = "Phones",
             productPrice = 59.5,
-            productStockCount = 12,
+            productStockCount = 19,
             productSupplier = samsung
         )
     )
@@ -61,7 +61,7 @@ fun main() {
             "Laptop Core i5",
             "Computing",
             5500.0,
-            3,
+            0,
             null
         ),
     )
