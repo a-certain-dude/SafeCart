@@ -69,6 +69,8 @@ fun main() {
     /*Unpack the shipment, combine two list and make them one using flatten */
     val allInventory: List<Product> = listOf(cartonX1, cartonX2).flatten()
     allInventory.print()
+
+    "-----For Each Inventory-----".print()
     allInventory.forEach { it.print() } // this one strips them one by one.
 
     "-----Safe Supplier Audit-----".print()
@@ -76,6 +78,8 @@ fun main() {
         "Name : ${it.productName} -  ${it.productSupplier?.supportEmail ?: "No e-mail"}".print()
     }
 
+
+    "-----Stock Checking by splitting-----".print()
     val (outOfStock, availableStock) = allInventory.partition {
         it.productStockCount <= 0
     }
