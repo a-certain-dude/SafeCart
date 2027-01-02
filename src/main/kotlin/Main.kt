@@ -93,6 +93,8 @@ fun main() {
     "-----Available Stocks-----".print()
     "Name: ${availableStock.map { it.productName }},Stock: ${availableStock.map { it.productStockCount }} ".print()
 
+
+    "----------Storefront Display & Pagination----------".print()
     "-----Front Window Display-----".print()
     availableStock.take(2).forEach { it.print() }
 
@@ -104,6 +106,8 @@ fun main() {
     "-----Flash Sales Products-----".print()
     allInventory.slice(0..2).forEach { it.print() }
 
+    "----------Fast SKU Lookup & Existence----------".print()
+    "-----ID to Products-----".print()
     val productCatalogue: Map<String, Product> = allInventory.associate { it.productID to it }
     productCatalogue.forEach {
         "ID: ${it.key}  Product:    ````````````````````````````${it.value}".print()
@@ -124,8 +128,8 @@ fun main() {
     /*outOfStock.map { it.productName }.print()
     outOfStock.map { it.productStockCount }.print()
 
-   
+
     outOfStock.print()
-    availableStock.print()
+    availableStock.print()*/
 
 }
