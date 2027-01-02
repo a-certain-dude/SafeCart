@@ -94,8 +94,8 @@ fun main() {
     "Front Window Display".print()
     availableStock.take(2).joinToString().print()
 
-    "Main Shelf".print()
-    availableStock.drop(2).joinToString().print()
+    "-----Main Shelf-----".print()
+    availableStock.drop(2).forEach { it.print() }
 
     "-----Flash Sales Products-----".print()
     allInventory.slice(listOf(0, 2)).forEach { it.print() }
