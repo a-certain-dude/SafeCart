@@ -86,7 +86,7 @@ fun main() {
 
 
     "-----Out Of date Stocks-----".print()
-    "Name: ${outOfStock.map { it.productName }} Stock Balance: ${outOfStock.map { it.productStockCount }}".print()
+    "Name: ${outOfStock.map { it.productName }.joinToString()} Stock Balance: ${outOfStock.map { it.productStockCount }}".print()
 
     "-----Available Stocks-----".print()
     "Name: ${availableStock.map { it.productName }},Stock: ${availableStock.map { it.productStockCount }} ".print()
