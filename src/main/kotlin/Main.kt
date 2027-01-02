@@ -115,6 +115,11 @@ fun main() {
         "$product ``````````````` $bool".print()
     }
 
+    "````````Price and Name`````````".print()
+    productCatalogue["P04"]?.let { product ->
+        "Price of P04: ${product.productPrice}".print()
+    } ?: "Product P04 not found.".print()
+
 
     /*outOfStock.map { it.productName }.print()
     outOfStock.map { it.productStockCount }.print()
