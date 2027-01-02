@@ -98,7 +98,9 @@ fun main() {
     availableStock.drop(2).forEach { it.print() }
 
     "-----Flash Sales Products-----".print()
-    allInventory.slice(listOf(0, 2)).forEach { it.print() }
+    allInventory.slice(listOf(0, 2, 1)).forEach { it.print() } // This chooses specific
+    "-----Flash Sales Products-----".print()
+    allInventory.slice(0..2).forEach { it.print() }
 
 
     /*outOfStock.map { it.productName }.print()
