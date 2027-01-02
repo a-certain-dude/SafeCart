@@ -91,8 +91,8 @@ fun main() {
     "-----Available Stocks-----".print()
     "Name: ${availableStock.map { it.productName }},Stock: ${availableStock.map { it.productStockCount }} ".print()
 
-    "Front Window Display".print()
-    availableStock.take(2).joinToString().print()
+    "-----Front Window Display-----".print()
+    availableStock.take(2).forEach { it.print() }
 
     "-----Main Shelf-----".print()
     availableStock.drop(2).forEach { it.print() }
