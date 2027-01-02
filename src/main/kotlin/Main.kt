@@ -107,6 +107,13 @@ fun main() {
         "ID: ${it.key}  Product:    ````````````````````````````${it.value}".print()
     }
 
+    "````````Stock Map`````````".print()
+    val stockStatusMap: Map<Product, Boolean> = allInventory.associateWith { it.productStockCount > 0 }
+    stockStatusMap.forEach { (product, bool) ->
+        "$product ``````````````` $bool".print()
+    }
+
+
     /*outOfStock.map { it.productName }.print()
     outOfStock.map { it.productStockCount }.print()
 
